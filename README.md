@@ -3,7 +3,7 @@ Every awesome list on every topic, including awesome lists of awesome lists, upd
 
 This list was generated automatically from [awesome.ecosyste.ms](https://awesome.ecosyste.ms/), an open API service indexing awesome lists of open source software. It includes every eligible awesome list with at least 30 items and a description. Within each section, lists are grouped by star count (1,000–9,999, 100–999, 10–99, and so on), highest groups first, then sorted alphabetically.
 
-Last generated: 2026-12-25, 10272 lists.
+Last generated: 2026-12-26, 10285 lists.
 
 ## Contents
 - [Lists of Lists](#lists-of-lists)
@@ -648,6 +648,7 @@ Last generated: 2026-12-25, 10272 lists.
 - [awesome_qt_learning](https://github.com/0voice/awesome_qt_learning) - 2025年 qt 开发最新总结，提供全面的 qt 开发学习资源，涵盖从基础知识到实战项目的资料、文献、书籍、项目和示例，帮助你快速入门并逐步进阶，持续更新维护中！.
 - [more-awesome](https://github.com/0ex/more-awesome) - An extensive list of "awesome" lists to help you find resources and starting points on every topic.
 - [ultimate-awesome](https://github.com/andrew/ultimate-awesome) - Every awesome list on every topic, including awesome lists of awesome lists, updated daily.
+- [awesome](https://github.com/awelist/awesome) - A collection of awesome lists that are about a variety of different topics.
 - [awesome](https://github.com/wohugb/awesome) - 赞表.
 - [awesome-awesome](https://github.com/coopermaa/awesome-awesome) - Awesome collection of awesome lists.
 - [fucking-awesome](https://github.com/Correia-jpv/fucking-awesome) - 😎 Awesome lists about all kinds of interesting topics. With repository stars⭐ and forks🍴.
@@ -790,6 +791,7 @@ Last generated: 2026-12-25, 10272 lists.
 - [awesome-clojurescript](https://github.com/hantuzun/awesome-clojurescript) - A community driven list of ClojureScript frameworks, libraries and wrappers.
 
 ### CoffeeScript Lists
+- [awesome-framer](https://github.com/podo/awesome-framer) - A curated list of awesome things related to Framer prototyping tool.
 - [awesome-coffeescript](https://github.com/uhub/awesome-coffeescript) - A curated list of awesome CoffeeScript frameworks, libraries and software.
 
 ### Common Lisp Lists
@@ -1375,6 +1377,7 @@ Last generated: 2026-12-25, 10272 lists.
 - [Awesome-Domain-LLM](https://github.com/luban-agi/Awesome-Domain-LLM) - 收集和梳理垂直领域的开源模型、数据集及评测基准。.
 - [awesome-flake8-extensions](https://github.com/DmytroLitvinov/awesome-flake8-extensions) - :octocat: A curated awesome list of flake8 extensions. Feel free to contribute! :mortar_board:.
 - [awesome-generative-ai-data-scientist](https://github.com/business-science/awesome-generative-ai-data-scientist) - A curated list of 100+ resources for building and deploying generative AI specifically focusing on helping you become a Generative AI Data Scientist with LLMs.
+- [awesome-gog-galaxy](https://github.com/mixaill/awesome-gog-galaxy) - A list of GOG Galaxy 2.0 integrations and upcoming features.
 - [awesome-hermes-agent](https://github.com/0xnyk/awesome-hermes-agent) - Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.
 - [awesome-home-assistant](https://github.com/frenck/awesome-home-assistant) - A curated list of amazingly awesome Home Assistant resources.
 - [awesome-ida-x64-olly-plugin](https://github.com/fr0gger/awesome-ida-x64-olly-plugin) - A curated list of IDA x64DBG, Ghidra and OllyDBG plugins.
@@ -1576,6 +1579,7 @@ Last generated: 2026-12-25, 10272 lists.
 - [awesome-manus](https://github.com/redreamality/awesome-manus) - A curated list of open-source projects related to Manus technology stack, covering multimodal models, workflow orchestration, multi-agent systems, and tool integration.
 - [awesome-metaflow](https://github.com/npow/awesome-metaflow) - Every Metaflow extension worth knowing, curated and organized.
 - [awesome-mlx](https://github.com/akdeb/awesome-mlx) - A curated list of notable MLX projects.
+- [awesome-moral-evals](https://github.com/wassname/awesome-moral-evals) - Curated list of datasets for evaluating moral/ethical behaviour of LLMs: dilemmas, norms, moral foundations, ethics, honesty, personas.
 - [awesome-novel-skills](https://github.com/UnderleveledBuilder/awesome-novel-skills) - AI 写小说 · 网文 Skill 精选：扫榜拆书、长篇连载、去 AI 味、短剧剧本、翻译出海、发布、下载书源 | Curated agent skills for novels & web fiction.
 - [awesome-opensource-ai](https://github.com/aleksuix/awesome-opensource-ai) - A curated list of the best open source AI: LLMs (DeepSeek, Llama, Qwen, GLM, Gemma), agent frameworks, agent memory, RAG, vector databases, and local inference tools.
 - [awesome-os-llm](https://github.com/townie/awesome-os-llm) - Curated open-source LLMs, runtimes, evals, and use cases.
@@ -1901,12 +1905,14 @@ Last generated: 2026-12-25, 10272 lists.
 - [awesome-typesafe-jev](https://github.com/AbdelStark/awesome-typesafe-jev) - Awesome Jev: a source-backed field guide to TypeSafe's System One model, with SDKs, live demos, agent tools, and independent evaluations.
 - [claude-code-skills-zh](https://github.com/laolaoshiren/claude-code-skills-zh) - 中文开发者首选 Claude Code / Codex / Cursor / Gemini CLI Skills 精选集：452+ 核验资源（含公众号/小红书/飞书/企微）+ 22 个一键安装原创中文技能.
 - [many-ppt-skills](https://github.com/brycewang-stanford/many-ppt-skills) - Every AI slide-deck skill worth knowing, on one page — both the HTML and native-PPTX routes, compared on what actually decides the choice rather than on star count. Bilingual, auto-refreshed.
+- [awesome-agent-extensions](https://github.com/jyjyxt/awesome-agent-extensions) - Curated cross-platform directory of Claude Code plugins, Agent Skills, MCP servers, subagents, and extension tools for AI coding workflows.
 - [awesome-agent-infrastructure](https://github.com/backblaze-labs/awesome-agent-infrastructure) - A curated list of AI agent infrastructure: memory stores, vector databases, execution sandboxes, MCP servers, tool registries, observability, and evaluation tools for building and running autonomous agents.
 - [awesome-agent-skills](https://github.com/philipbankier/awesome-agent-skills) - A directory of skills, tools, and plugins across AI-agent ecosystems.
 - [awesome-ai-media-skills](https://github.com/juneyaooo/awesome-ai-media-skills) - A curated list of Claude Code skills, MCP servers, and AI agent capabilities for video creation, social media management, and content automation.
 - [awesome-claude-seo-skills](https://github.com/zhuyansen/awesome-claude-seo-skills) - Open-source Claude SEO skills, SEO MCP servers and GEO tools for coding agents. Each read and security-graded. EN + 中文.
 - [awesome-codex-skills](https://github.com/zhuyansen/awesome-codex-skills) - Open-source skills, plugins and workflows made for OpenAI Codex. 213 repos in six kinds, each read and security-graded. EN + 中文.
 - [awesome-deepagent-skills](https://github.com/egoalpha/awesome-deepagent-skills) - A curated list of awesome Agent Skills, tools, and resources for building modular AI agents.
+- [awesome-magento-ai](https://github.com/MagePsycho/awesome-magento-ai) - Curated list of AI tools for Magento 2, Adobe Commerce & Mage-OS — agent skills, MCP servers, modules, CLIs, starter kits.
 - [awesome-scientific-ai-tools](https://github.com/Harsh9005/awesome-scientific-ai-tools) - A curated list of AI-powered tools, MCP servers, and agent skills for scientific research. From literature search to manuscript submission.
 - [awesome-seo-geo-skills](https://github.com/UnderleveledBuilder/awesome-seo-geo-skills) - SEO 和 GEO Skill（技能包）精选：关键词、内容、技术审计、排名数据，以及让 ChatGPT、Perplexity、Google AI 概览、豆包、元宝、Kimi 引用你的 GEO，Claude Code、Codex、龙虾 OpenClaw 等智能体可用 | Curated agent skills for SEO and GEO (generative engine optimization): keyword research, technical audits and AI search visibility.
 - [awesome-story-skills](https://github.com/UnderleveledBuilder/awesome-story-skills) - 能直接装、直接用的 AI 写故事开源工具（不是论文清单）：小说、网文、剧本、短剧、跑团、同人和非虚构叙事的 skill、应用和框架，按叙事方法分类 · Ready-to-use open-source tools for LLM storytelling, not a paper list: skills, apps and harnesses for novels, scripts, interactive fiction, roleplay and narrative nonfiction, sorted by method.
@@ -2260,6 +2266,7 @@ Last generated: 2026-12-25, 10272 lists.
 - [awesome-livros-ia](https://github.com/ciro-maciel/awesome-livros-ia) - Livros sobre inteligência artificial em português: do primeiro uso à profissão, de quem constrói ao debate.
 - [awesome-mcp-registry](https://github.com/sunnamed434/awesome-mcp-registry) - AI-curated, self-updating directory of MCP servers. Discovered from GitHub & the official registry, analyzed and ranked by AI weekly.
 - [awesome-mcp-servers](https://github.com/ayaanjan76/awesome-mcp-servers) - 🚀 Explore a curated collection of top Model Context Protocol (MCP) servers for seamless connectivity and enhanced experiences in your projects.
+- [awesome-mcp-servers](https://github.com/BrethofAI/awesome-mcp-servers) - Curated Model Context Protocol servers for Claude, agents, and the growing MCP ecosystem.
 - [awesome-mcp-servers](https://github.com/dhanushnehru/awesome-mcp-servers) - A curated list of awesome Model Context Protocol (MCP) servers, tools, SDKs and resources for AI assistants like Claude.
 - [awesome-mcp-servers](https://github.com/techiral/awesome-mcp-servers) - Awesome MCP Servers - A curated list of Model Context Protocol servers.
 - [awesome-multi-agent-papers](https://github.com/vchaitanyachowdari/awesome-multi-agent-papers) - A Compilation of the best Multi Agent Papers.
@@ -2323,6 +2330,7 @@ Last generated: 2026-12-25, 10272 lists.
 - [Awesome-AI-Governance-Compliance](https://github.com/ishandutta2007/Awesome-AI-Governance-Compliance) - Top AI Governance Compliance (Opensource) Star if you like it!
 - [Awesome-AI-Model-Gateway-Governance](https://github.com/ishandutta2007/Awesome-AI-Model-Gateway-Governance) - Top AI Model Gateway Governance (Opensource) Star if you like it!
 - [awesome-misfit-machines](https://github.com/sipyourdrink-ltd/awesome-misfit-machines) - An independent catalog of tools for building software, checking AI systems and running internet radio.
+- [awesome-osfi](https://github.com/dwaynewyj/awesome-osfi) - A curated list of OSFI guidelines, letters, bulletins, reports and open resources for Canadian banks and insurers.
 
 ### AI marketing Topic Lists
 
@@ -3104,7 +3112,7 @@ Last generated: 2026-12-25, 10272 lists.
 - [awesome-totally-open-chatgpt](https://github.com/nichtdax/awesome-totally-open-chatgpt) - A list of totally open alternatives to ChatGPT.
 - [awesome-transformer-nlp](https://github.com/cedrickchee/awesome-transformer-nlp) - A curated list of NLP resources focused on Transformer networks, attention mechanism, GPT, BERT, ChatGPT, LLMs, and transfer learning.
 - [Awesome-AGI](https://github.com/EmbraceAGI/Awesome-AGI) - A curated list of awesome AGI frameworks, software and resources.
-- [awesome-ai](https://github.com/cssmagic/awesome-ai) - 收集分享 AI 大型语言模型 (LLM)、AI 辅助编程、AI 绘画等领域的常用资料，探索生成式人工智能的应用与开发。.
+- [awesome-ai](https://github.com/cssmagic/awesome-ai) - A curated list of AI models, tools, and learning resources for coding, creative work, and more. | 收集分享 AI 大型语言模型 (LLM)、AI 编程、AI 绘画等领域的常用资料，探索人工智能的应用与开发。.
 - [awesome-ai-images-prompts](https://github.com/dongyubin/awesome-ai-images-prompts) - 2026年11月更新，精选适用于 GPT Image 2、2.5、Gemini Nano-banana Pro 2.1 Image Prompts、即梦、豆包 Seedream 4.0、Hunyuan 3.0、ChatGPT-4o、Grok Image、FLUX、Ideogram、Imagen、Leonardo Ai、Midjourney、Seedance 2.0等AI生图大模型的提示词.
 - [awesome-autonomous-gpt](https://github.com/ScarletPan/awesome-autonomous-gpt) - A curated list of awesome projects and resources related to autonomous AI agents.
 - [awesome-chatgpt](https://github.com/eason-dev/awesome-chatgpt) - Curated list of ChatGPT related resource, tools, prompts, apps / ChatGPT 相關優質資源、工具、應用的精選清單。.
@@ -3540,6 +3548,7 @@ Last generated: 2026-12-25, 10272 lists.
 - [Awesome-3D-Scene-Reconstruction-Computer-Vision](https://github.com/ishandutta2007/Awesome-3D-Scene-Reconstruction-Computer-Vision) - Top 3D Scene Reconstruction Computer Vision (Opensource) Star if you like it!
 - [awesome-action-prediction-list](https://github.com/guglielmocamporese/awesome-action-prediction-list) - A curated list of papers and resources linked to action anticipation and early action recognition from videos.
 - [Awesome-AI-Creative-Tools-Computer-Vision](https://github.com/ishandutta2007/Awesome-AI-Creative-Tools-Computer-Vision) - Top AI Creative Tools Computer Vision (Opensource) Star if you like it!
+- [awesome-badminton-ai](https://github.com/Spherely/awesome-badminton-ai) - Curated open-source registry of Badminton AI: shuttlecock tracking (TrackNet, MonoTrack, WASB), ShuttleSet & CoachAI datasets, papers, smart launchers & apps (6 locales).
 - [awesome-biometrics](https://github.com/tibaes/awesome-biometrics) - A curated list of biometrics related material.
 - [Awesome-Computer-Vision-Posture-Tracking](https://github.com/ishandutta2007/Awesome-Computer-Vision-Posture-Tracking) - Top Computer Vision Posture Tracking (Opensource) Star if you like it!
 - [awesome-computer-vision-tools](https://github.com/mawady/awesome-computer-vision-tools) - Curated tools for the full CV pipeline: training, data augmentation, experiment tracking, inference, edge deployment, and MLOps.
@@ -3989,7 +3998,7 @@ Last generated: 2026-12-25, 10272 lists.
 - [nepali-devblogs](https://github.com/yankeexe/nepali-devblogs) - Collection of blogs/publications by Nepali devs.
 - [publicsectornl](https://github.com/j535d165/publicsectornl) - Open Source in the public sector in the Netherlands.
 - [awesome-ai-tools-pricing](https://github.com/AMPM-AIOPS-HQ/awesome-ai-tools-pricing) - Pricing, free tier limits & cheapest paid plans for 100+ mainstream AI tools. Every row has an official source URL and last-verified date. Exported daily. Live site: ampm-aiops.com.
-- [awesome-crypto-cards](https://github.com/liam1024-tech/awesome-crypto-cards) - Curated, source-backed directory and dataset of 103+ crypto debit/prepaid cards (Visa/Mastercard) and stablecoin payment solutions.
+- [awesome-crypto-cards](https://github.com/liam1024-tech/awesome-crypto-cards) - Curated, source-backed directory and dataset of 230+ crypto debit/prepaid cards (Visa/Mastercard) and stablecoin payment solutions.
 - [webarchiving-awesome-graph](https://github.com/deutsche-nationalbibliothek/webarchiving-awesome-graph) - This graph data is extracted from the Awesome Web Archiving README.
 
 ### Debian Topic Lists
@@ -4280,6 +4289,7 @@ Last generated: 2026-12-25, 10272 lists.
 - [awesome-devops](https://github.com/patilswapnilv/awesome-devops) - Awesome resources for DevOps.
 - [awesome-devops-freelance](https://github.com/adurrr/awesome-devops-freelance) - A curated list of awesome DevOps platforms, tools, practices, and resources for freelancers in 2026. Covers all Ops paradigms (DevOps, DevSecOps, DataOps, MLOps, AIOps, FinOps, LLMOps) with deep research, extended tool lists, freelancer career analysis, and actionable guidance. Licensed under AGPLv3 to ensure knowledge remains open and accessible.
 - [awesome-devops-platform](https://github.com/tysoncung/awesome-devops-platform) - 🚀 A curated list of awesome Platform Engineering tools, practices, and resources for building modern Internal Developer Platforms (IDPs) and cloud-native infrastructure.
+- [Awesome-Enterprise-Developer-Tooling](https://github.com/ishandutta2007/Awesome-Enterprise-Developer-Tooling) - Top Enterprise Developer Tooling (Opensource) Star if you like it!
 - [awesome-feature-flags](https://github.com/tech-and-finance/awesome-feature-flags) - A curated list of feature flag tools, SDKs, services, and resources for progressive delivery.
 - [awesome-infrastructure](https://github.com/raya-ac/awesome-infrastructure) - A curated list of infrastructure, monitoring, and DevOps resources.
 - [awesome-modern-devops](https://github.com/walidsa3d/awesome-modern-devops) - A curated list of awesome modern devops tools and resources.
@@ -4446,7 +4456,6 @@ Last generated: 2026-12-25, 10272 lists.
 ### eBPF Topic Lists
 
 - [awesome-ebpf](https://github.com/qmonnet/awesome-ebpf) - A curated list of awesome projects related to eBPF.
-- [awesome-aya](https://github.com/aya-rs/awesome-aya) - A curated list of awesome eBPF 🐝 projects using aya-rs and Rust 🦀.
 - [awesome-cilium](https://github.com/seifrajhi/awesome-cilium) - A curated list of awesome projects related to cilium.
 - [awesome-ebpf-zh](https://github.com/eunomia-bpf/awesome-ebpf-zh) - 与 eBPF 相关的精选项目的中文清单 （自动翻译自.
 - [Awesome-Automated-Telemetry-Collection-Agent](https://github.com/ishandutta2007/Awesome-Automated-Telemetry-Collection-Agent) - Top Automated Telemetry Collection Agent (Opensource) Star if you like it!
@@ -4923,7 +4932,7 @@ Last generated: 2026-12-25, 10272 lists.
 - [awesome-geo](https://github.com/luka2chat/awesome-geo) - 🚀 A curated list of awesome resources for Generative Engine Optimization (GEO) - optimizing content for AI search engines like ChatGPT, Perplexity, Claude, and Google AI Overviews.
 - [awesome-geospatial-companies](https://github.com/chrieke/awesome-geospatial-companies) - :globe_with_meridians: List & Map of 800+ companies for geospatial jobs (GIS, Earth Observation, UAV, Satellite, Digital Farming, .).
 - [awesome-historical-maps](https://github.com/stark1tty/awesome-historical-maps) - Historic(al) Maps: Meta guidance, tools, repositories, databases, search engines, and online resources for the exploration of Historic and Historical Maps.
-- [Awesome-AECO](https://github.com/awesome-aeco/Awesome-AECO) - A curated list of open-source AECO (Architecture, Engineering, Construction, Operations) tools: BIM, IFC, CAD, Revit, simulation, structural analysis, parametric design, digital twins, GIS, cost estimation and AI.
+- [Awesome-AECO](https://github.com/awesome-aeco/Awesome-AECO) - Curated open-source tools for Architecture, Engineering, Construction and Operations (AECO): BIM, IFC, CAD, Revit, simulation, structural analysis, parametric design, digital twins, GIS, cost estimation and AI.
 - [awesome-ASI](https://github.com/awesome-spectral-indices/awesome-ASI) - A curated list of Awesome Spectral Indices (ASI) resources.
 - [awesome-cesium](https://github.com/reed-soul/awesome-cesium) - A curated list of awesome CesiumJS resources, libraries, tools, and integrations for 3D geospatial app.
 - [awesome-maps](https://github.com/drushadrusha/awesome-maps) - 🗺️ A curated list of awesome interactive maps. #EI9901.
@@ -5826,6 +5835,7 @@ Last generated: 2026-12-25, 10272 lists.
 - [awesome-developer-marketing](https://github.com/ronakganatra/awesome-developer-marketing) - A living document of hand-picked resources for marketers working on dev-centric products.
 - [awesome-digital-marketing](https://github.com/paulbradish/awesome-digital-marketing) - 😎 A curated list of awesome digital marketing guides, resources, services, & more.
 - [awesome-ecommerce-stack](https://github.com/astrotars/awesome-ecommerce-stack) - 💰 Popular marketing tools and add-ons used by 10,000+ of the top e-commerce stores.
+- [awesome-email-marketing](https://github.com/LLazyEmail/awesome-email-marketing) - ✉️ An awesome list of resources for email marketing.
 - [awesome-gtm-engineering](https://github.com/marketinguys/awesome-gtm-engineering) - A curated list of tools, libraries, frameworks, and resources for Go-To-Market (GTM) Engineering — the intersection of engineering and marketing, focused on growth, automation, attribution, analytics, and experimentation.
 - [awesome-lead-generation](https://github.com/dariubs/awesome-lead-generation) - A curated list of tools, strategies, and resources for generating and converting leads.
 - [awesome-marketing](https://github.com/bestofmarketing/awesome-marketing) - A curated list of awesome marketing tools and resources.
@@ -5834,7 +5844,6 @@ Last generated: 2026-12-25, 10272 lists.
 - [awesome-submitlist](https://github.com/alvinunreal/awesome-submitlist) - Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.
 - [awesome-ai-gtm](https://github.com/ong/awesome-ai-gtm) - A curated guide to the new generation of AI GTM tools.
 - [awesome-developer-tools-marketing](https://github.com/tyaga001/awesome-developer-tools-marketing) - Awesome-developer-tools-marketing.
-- [awesome-email-marketing](https://github.com/LLazyEmail/awesome-email-marketing) - ✉️ An awesome list of resources for email marketing.
 - [awesome-marketing-repos](https://github.com/kokasexton/awesome-marketing-repos) - A curated awesome list of the best open-source GitHub repos for marketing teams - AI tools, automation, analytics, SEO, email, growth engineering, and more.
 - [awesome-mautic](https://github.com/luizeof/awesome-mautic) - Curated List of Mautic Plugins, Blogs, Repositories and Themes.
 - [awesome-product-marketing](https://github.com/a692570/awesome-product-marketing) - A curated and opinionated list of AI-era resources for Product Marketing Managers at developer-focused companies.
@@ -5907,6 +5916,7 @@ Last generated: 2026-12-25, 10272 lists.
 - [awesome-bim-tools](https://github.com/sharafutdinovdi/awesome-bim-tools) - Curated list of tools for BIM and the Autodesk ecosystem: Revit, Dynamo, IFC, MCP servers and more.
 - [awesome-corsair](https://github.com/corsairdev/awesome-corsair) - Apps, agents and tools built on Corsair, each with a link to its code.
 - [Awesome-Craft-Notion](https://github.com/EdisonTKPcom/Awesome-Craft-Notion) - A curated list of open-source Notion tools, including official SDKs, MCP servers, exporters, renderers and self-hosted wiki and workspace alternatives.
+- [awesome-enterprise-ontology](https://github.com/opensilex-ai/awesome-enterprise-ontology) - Curated bilingual list (EN/中文) of enterprise ontology platforms, standards, tools, benchmarks, and papers for governing AI agents — refreshed twice weekly.
 - [awesome-gtm-mcp-servers](https://github.com/matteotitta/awesome-gtm-mcp-servers) - Model Context Protocol servers for the go-to-market stack: CRM, enrichment, sales, SEO, ads, analytics, lifecycle, and support.
 - [awesome-hyperliquid](https://github.com/hypr-markets/awesome-hyperliquid) - A curated list of Hyperliquid apps, open-source tools, trading bots, AI and MCP servers, SDKs, data and infrastructure.
 - [awesome-legal-mcp-servers](https://github.com/gbrussich52/awesome-legal-mcp-servers) - Curated list of AI tools & MCP servers for law firms — legal research, contract review, case management, billing, compliance. Maintained alongside legalaimcp.com.
@@ -5918,6 +5928,7 @@ Last generated: 2026-12-25, 10272 lists.
 - [awesome-mcp-servers](https://github.com/basilahamed/awesome-mcp-servers) - ⭐ Curated list of Model Context Protocol (MCP) servers - tools that extend Claude Desktop, Cursor, Windsurf, and other MCP clients with custom capabilities.
 - [awesome-mcpb](https://github.com/mgoldsborough/awesome-mcpb) - A curated list of awesome MCPB (MCP Bundle) packages for the Model Context Protocol.
 - [awesome-mistral-connectors](https://github.com/rdmgator12/awesome-mistral-connectors) - A curated directory of Mistral Le Chat connectors and integrations — organized by category with descriptions and use cases.
+- [awesome-personal-context](https://github.com/rawmemory/awesome-personal-context) - A strictly curated, human-reviewed catalog of pure Personal Context systems across the 4-stage loop (Collect → Distill → Consume → Update), maintained by Raw Memory.
 - [awesome-vibecading](https://github.com/vibecading/awesome-vibecading) - A catalog of AI tools for creative software, sorted by program and by task.
 - [Gemini-Awesome-List-](https://github.com/rdmgator12/Gemini-Awesome-List-) - A curated directory of every extension and connected app across Gemini's two integration surfaces — consumer Connected Apps + Gemini CLI Extensions — organized by category with descriptions and use cases.
 - [verified-remote-mcp-servers](https://github.com/odedkovach/verified-remote-mcp-servers) - Remote MCP servers, each checked with a real MCP handshake. PRs are verified automatically and merged within a day. Maintained by Appside.
@@ -6237,7 +6248,6 @@ Last generated: 2026-12-25, 10272 lists.
 - [diy-synths](https://github.com/Atarity/diy-synths) - List of open-source synths 🎹.
 - [made-in-indonesia](https://github.com/rujukan/made-in-indonesia) - Curated list Open source software made by indonesian. 🇮🇩 Project Perangkat lunak sumber terbuka yang dibuat oleh orang indonesia.
 - [progressive-enhancement-resources](https://github.com/voorhoede/progressive-enhancement-resources) - Resources on Progressive Enhancement. From concept and strategies to feature detection & testing methods. Complete with a list of (code) examples.
-- [awesome-alt-clouds](https://github.com/datum-cloud/awesome-alt-clouds) - A list of specialized clouds that span traditional infra, AI, data, connectivity, and more.
 - [awesome-asterisk](https://github.com/ictinnovations/awesome-asterisk) - A curated list of open source tools, libraries and resources for Asterisk.
 - [awesome-dotmy-opendata-resources](https://github.com/Sinar/awesome-dotmy-opendata-resources) - A curated list of Malaysia Centric Open Data, Guides, Resources & Misc.
 - [awesome-fr](https://github.com/websealevel/awesome-fr) - Une liste organisée de ressources gratuites pour la programmation, le web et le design. Régulièrement mise à jour.
@@ -7410,7 +7420,6 @@ Last generated: 2026-12-25, 10272 lists.
 
 ### Tutorial Topic Lists
 
-- [awesome-framer](https://github.com/podo/awesome-framer) - A curated list of awesome things related to Framer prototyping tool.
 - [awesome-harmony](https://github.com/Wscats/awesome-harmony) - 收录来源于网上鸿蒙系统开发的相关资料.
 - [awesome-package-maintainer](https://github.com/jubalh/awesome-package-maintainer) - How to become a packager.
 - [build-your-own-x-zh](https://github.com/buhe/build-your-own-x-zh) - 🤓 Build your own (insert technology here) simplified chinese version.
@@ -7893,7 +7902,6 @@ Last generated: 2026-12-25, 10272 lists.
 - [awesome-genome-visualization](https://github.com/cmdcolin/awesome-genome-visualization) - A list of interesting genome browser and genome visualization programs.
 - [awesome-gitops](https://github.com/weaveworks/awesome-gitops) - A curated list for awesome GitOps resources.
 - [awesome-gnome](https://github.com/Kazhnuz/awesome-gnome) - A curated list of awesome apps, extensions, modules, themes and tools for the Gnome Desktop Environment.
-- [awesome-gog-galaxy](https://github.com/mixaill/awesome-gog-galaxy) - A list of GOG Galaxy 2.0 integrations and upcoming features.
 - [awesome-google-vrp-writeups](https://github.com/xdavidhu/awesome-google-vrp-writeups) - 🐛 A list of writeups from the Google VRP Bug Bounty program.
 - [awesome-gpt](https://github.com/formulahendry/awesome-gpt) - A curated list of awesome projects and resources related to GPT, ChatGPT, OpenAI, LLM, and more.
 - [awesome-gpt4](https://github.com/radi-cho/awesome-gpt4) - A curated list of prompts, tools, and resources regarding the GPT-4 language model.
@@ -8599,6 +8607,7 @@ Last generated: 2026-12-25, 10272 lists.
 - [awesome-http-clients](https://github.com/mrmykey/awesome-http-clients) - 💎 A curated list of awesome HTTP Clients for exploring, debugging, and testing APIs. Best place to find postman alternatives.
 - [awesome-human-motion](https://github.com/derikon/awesome-human-motion) - 🏃‍♀️ A curated list about human motion capture, analysis and synthesis.
 - [Awesome-Human-Video-Generation](https://github.com/wentaoL86/Awesome-Human-Video-Generation) - A work list of recent human video generation method. This repository focus on half/full body human video generation method, The Nerf, Gaussian splashing, Motion Pose, and talking head/Portrait is not included. Our details survey is online now.
+- [awesome-hummingbot](https://github.com/hummingbot/awesome-hummingbot) - A collection of awesome stuff related to Hummingbot ecosystem.
 - [awesome-hyper-v-exploitation](https://github.com/shogunlab/awesome-hyper-v-exploitation) - A curated list of Hyper-V exploitation resources, fuzzing and vulnerability research.
 - [awesome-hyperledger-fabric](https://github.com/wearetheledger/awesome-hyperledger-fabric) - A curated list of resources for creating applications with hyperledger fabric.
 - [awesome-hyperspectral-image-unmixing](https://github.com/xiuheng-wang/awesome-hyperspectral-image-unmixing) - Resource collection for the paper "Integration of Physics-Based and Data-Driven Models for Hyperspectral Image Unmixing: A summary of current methods" (SPM 2023).
@@ -9333,7 +9342,6 @@ Last generated: 2026-12-25, 10272 lists.
 - [women-teaching-tech](https://github.com/ComunidadeCafeina/women-teaching-tech) - Uma lista de canais ou cursos sobre tecnologia feitos por mulheres.
 - [World-Simulator](https://github.com/ALEEEHU/World-Simulator) - [IEEE TPAMI 2026] Simulating the Real World: Survey & Resources, which contains our survey "Simulating the Real World: A Unified Survey of Multimodal Generative Models" (IEEE TPAMI, 2026) and Awesome-Text2X-Resources. Watch this repository for the latest updates! 🔥.
 - [adversarial-attacks-and-defenses-for-windows-pe-malware-detection](https://github.com/ryderling/adversarial-attacks-and-defenses-for-windows-pe-malware-detection) - A curated resource list of adversarial attacks and defenses for Windows PE malware detection.
-- [awesome](https://github.com/awelist/awesome) - A collection of awesome lists that are about a variety of different topics.
 - [awesome](https://github.com/bnb-chain/awesome) - A curated list of awesome projects in BNB Chain ecosystem.
 - [awesome](https://github.com/ceramicnetwork/awesome) - A list of awesome projects built on Ceramic.
 - [awesome](https://github.com/cncolder/awesome) - A curated list of my GitHub shopping cart.
@@ -9414,6 +9422,7 @@ Last generated: 2026-12-25, 10272 lists.
 - [awesome-ai-token-proxies](https://github.com/click33/awesome-ai-token-proxies) - 🖖 AI Token 中转站合集.
 - [awesome-ai-video](https://github.com/xaramore/awesome-ai-video) - A curated list of awesome AI tools for video editing, generation, enhancement, and more.
 - [awesome-ai-video](https://github.com/zhaotoday/awesome-ai-video) - AI 视频生产资源索引。收录短剧 / 漫剧产线、一键短视频、高光切片与混剪、时间线剪辑器、ComfyUI × MiniMax H3、Agent 框架与 Skills、画布工作台，以及云厂商智剪 / 高光 API 与相关产品。.
+- [awesome-ai4cad](https://github.com/gudo7208/awesome-ai4cad) - Survey & curated paper list: AI meets CAD — 700+ papers across generation, understanding, optimization, and manufacturing (2018–2026).
 - [awesome-AI4SingleCell](https://github.com/sallyqus/awesome-AI4SingleCell) - Must-read papers on deep learning based methodology paper for single cell data analysis.
 - [awesome-aigc](https://github.com/aigchub/awesome-aigc) - Awesome AIGC 项目列表, 中文.
 - [awesome-AIGC-tools](https://github.com/jiji262/awesome-AIGC-tools) - AIGC information including ChatGPT , GPT-4 and others.
@@ -11066,6 +11075,7 @@ Last generated: 2026-12-25, 10272 lists.
 - [awesome-algorithm-engineer](https://github.com/xw3278/awesome-algorithm-engineer) - 算法工程师学习资料.
 - [awesome-algorithms](https://github.com/eric-erki/awesome-algorithms) - A curated list of awesome places to learn and/or practice algorithms.
 - [awesome-algorithms](https://github.com/ieiei/awesome-algorithms) - Algorithms in large system.
+- [awesome-ambient-ai](https://github.com/rawmemory/awesome-ambient-ai) - A strictly curated, human-reviewed catalog of Ambient AI: continuous sensing, personal memory, proactive triggers, real-time desktop & background agents, wearables, anti-1984 privacy safeguards, and honest post-mortems.
 - [awesome-ambient-noises](https://github.com/jamb0ss/awesome-ambient-noises) - A curated list of awesome ambient noises for listening while programming.
 - [awesome-amii-hpc](https://github.com/Amii-Open-Source/awesome-amii-hpc) - A curated list of high-performance computing resources tailored to Amii.
 - [awesome-AML](https://github.com/Milkigit/awesome-AML) - Awesome list for adversarial machine learning (AML) papers. Since I used to work on privacy-preserving machine learning, I found AML quite interesting and promising as well. :).
@@ -11275,6 +11285,7 @@ Last generated: 2026-12-25, 10272 lists.
 - [awesome-claude-code-cn](https://github.com/bbylw/awesome-claude-code-cn) - Awesome Claude Code Awesome 一个精心策划的技能、代理、插件、钩子和其他令人惊叹的工具列表，用于增强您的 Claude Code 工作流程。.
 - [awesome-claw-cn](https://github.com/anthhub/awesome-claw-cn) - 🦞 中文 OpenClaw 生态资源精选列表 — 框架衍生、国内平台集成、国产大模型、中文教程、视频教程、Skills 插件、云部署、安全合规、社区.
 - [awesome-claw-opus](https://github.com/anthhub/awesome-claw-opus) - 🦞🔒 A curated list of OpenClaw security, self-hosting, and enterprise resources — CVEs, hardening, deployment, monitoring, compliance, ecosystem.
+- [awesome-cleverlang](https://github.com/cleverlang/awesome-cleverlang) - A curated list of CleverLang packages, tools, projects, and resources.
 - [awesome-cli](https://github.com/dakotac1994/awesome-cli) - A curated awesome list of command-line tools — shells, TUIs, CLIs, cloud CLIs, AI coding assistants, and frameworks for building them. OSS and proprietary, honestly labeled.
 - [awesome-cli-apps](https://github.com/evolver-dev/awesome-cli-apps) - Fork of agarrharr/awesome-cli-apps.
 - [awesome-cli-tools-2026](https://github.com/spinov001-art/awesome-cli-tools-2026) - Awesome CLI Tools 2026 — curated list of 50+ modern command-line tools for developers (Rust, Go, Python).
@@ -11696,6 +11707,7 @@ Last generated: 2026-12-25, 10272 lists.
 - [awesome-igmo-informatique](https://github.com/Fcmam5/awesome-igmo-informatique) - S4 informatique materials All In One, منكم و إليكم :).
 - [awesome-ihave](https://github.com/ionething/awesome-ihave) - 我的.
 - [awesome-image-matting](https://github.com/kshitijagrwl/awesome-image-matting) - A curated list of research and resources for image matting.
+- [awesome-image-to-pptx](https://github.com/itsyujay/awesome-image-to-pptx) - Tools and open-source building blocks that turn slide images, screenshots and image-only PDFs into editable PowerPoint (PPTX).
 - [awesome-images](https://github.com/ApoorvSaxena/awesome-images) - Collection of awesome things regarding image optimisations and utility.
 - [awesome-impact-evaluators](https://github.com/davidgasquez/awesome-impact-evaluators) - 💡 A curated list of resources for understanding and implementing Impact Evaluators.
 - [awesome-incident-response](https://github.com/eric-erki/awesome-incident-response) - A curated list of tools for incident response.
@@ -11711,6 +11723,7 @@ Last generated: 2026-12-25, 10272 lists.
 - [awesome-interview-questions](https://github.com/harrypotter0/awesome-interview-questions) - :octocat: A curated awesome list of lists of interview questions. Feel free to contribute! :mortar_board:.
 - [awesome-intune](https://github.com/kbaker827/awesome-intune) - Curated list of awesome Microsoft Intune resources, tools, and scripts.
 - [Awesome-Inventory-Stock-Level-Tracking](https://github.com/ishandutta2007/Awesome-Inventory-Stock-Level-Tracking) - Top Inventory Stock Level Tracking (Opensource) Star if you like it!
+- [Awesome-Inventory-Tracking-Management](https://github.com/ishandutta2007/Awesome-Inventory-Tracking-Management) - Top Inventory Tracking Management (Opensource) Star if you like it!
 - [awesome-iobroker](https://github.com/ioBroker/awesome-iobroker) - A curated list of amazingly awesome ioBroker resources.
 - [awesome-ionic-4](https://github.com/rathoreabhijeet/awesome-ionic-4) - A curated list of awesome Ionic 4 libraries, starters and resources.
 - [awesome-ios](https://github.com/mjhassan/awesome-ios) - Libraries which is very helpful and needs in continous use.
@@ -11957,7 +11970,6 @@ Last generated: 2026-12-25, 10272 lists.
 - [awesome-money](https://github.com/jbenjoseph/awesome-money) - Tracking all the places to grant money for your projects or education.
 - [awesome-mongodb](https://github.com/eric-erki/awesome-mongodb) - A curated list of awesome MongoDB resources, libraries, tools and applications.
 - [awesome-montreal](https://github.com/ubermuda/awesome-montreal) - A curated list of awesome things to do in Montreal.
-- [awesome-moral-evals](https://github.com/wassname/awesome-moral-evals) - Curated list of datasets for evaluating moral/ethical behaviour of LLMs: dilemmas, norms, moral foundations, ethics, honesty, personas.
 - [awesome-mp](https://github.com/hbcui1984/awesome-mp) - 小程序类动态App学习资料汇总.
 - [awesome-mri-physics](https://github.com/festus0/awesome-mri-physics) - Curated open-source tools, datasets, tutorials, and communities for MRI physics, pulse sequence development, reconstruction, spectroscopy, and quantitative imaging.
 - [awesome-mruby](https://github.com/gdwrd/awesome-mruby) - 🕶 A curated list of awesome MRuby frameworks, libraries and software.
@@ -12343,6 +12355,7 @@ Last generated: 2026-12-25, 10272 lists.
 - [awesome-stock-resources](https://github.com/aceakira1017/awesome-stock-resources) - 🌇 A collection of links for free stock photography, video and Illustration websites.
 - [awesome-stock-resources](https://github.com/eric-erki/awesome-stock-resources) - A collection of links for free stock photography, video and Illustration websites.
 - [awesome-stoicism](https://github.com/isaccanedo/awesome-stoicism) - 💆‍♂️ Stoic philosophy resources.
+- [awesome-streaming-agents](https://github.com/lg-li/awesome-streaming-agents) - A curated list of streaming agents, covering AI systems (LLM/VLM/VLA/video gen.) that are time-sensitive, real-time responsive, proactive, and capable of processing unbounded streaming inputs.
 - [awesome-stripe-ja](https://github.com/jp-stripes/awesome-stripe-ja) - 日本語で書かれているStripeのツール、チュートリアル、記事などのリンク集.
 - [awesome-stt-tools](https://github.com/danielrosehill/awesome-stt-tools) - A few useful speech to text tools that I've stumbled across including browser extensions, Linux desktop tools and ASR.
 - [awesome-styleguides](https://github.com/henriquemenezes/awesome-styleguides) - A list of styleguides.
